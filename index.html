@@ -197,6 +197,21 @@ svg.i{ width:20px; height:20px; flex-shrink:0; fill:none; stroke:currentColor; s
 .post .kind{ font-size:13px; font-weight:700; color:var(--red-ink); border:1px solid currentColor; padding:0 8px; border-radius:2px; }
 .post h2{ font-size:26px; line-height:1.4; margin:10px 0 8px; }
 .post p:not(.meta){ color:var(--ink-2); }
+.post h3{ font-size:19px; margin:18px 0 6px; }
+.post ul{ margin:0; padding-left:1.3em; color:var(--ink-2); list-style:disc; }
+.post ul li{ margin:2px 0; }
+.post .lead{ font-weight:700; color:var(--ink) !important; }
+.post .note{ font-size:14.5px; margin-top:16px; padding-top:12px; border-top:1px dashed rgba(26,20,16,.3); }
+.post p + p{ margin-top:10px; }
+.post .btn{ margin-top:18px; }
+.post-more{ margin-top:14px; }
+.post-more > summary{ display:inline-flex; align-items:center; gap:6px; cursor:pointer; list-style:none; font-weight:700; font-size:15.5px; color:var(--red-ink); border-bottom:1px solid currentColor; padding-bottom:1px; }
+.post-more > summary::-webkit-details-marker{ display:none; }
+.post-more > summary::after{ content:"＋"; font-size:14px; }
+.post-more[open] > summary::after{ content:"－"; }
+.post-more[open] > summary .open-t{ display:none; }
+.post-more:not([open]) > summary .close-t{ display:none; }
+.post-more > summary + *{ margin-top:12px; }
 
 @media (max-width: 1180px){
   .nav{ gap:16px; }

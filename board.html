@@ -194,6 +194,21 @@ svg.i{ width:20px; height:20px; flex-shrink:0; fill:none; stroke:currentColor; s
 .post .kind{ font-size:13px; font-weight:700; color:var(--red-ink); border:1px solid currentColor; padding:0 8px; border-radius:2px; }
 .post h2{ font-size:26px; line-height:1.4; margin:10px 0 8px; }
 .post p:not(.meta){ color:var(--ink-2); }
+.post h3{ font-size:19px; margin:18px 0 6px; }
+.post ul{ margin:0; padding-left:1.3em; color:var(--ink-2); list-style:disc; }
+.post ul li{ margin:2px 0; }
+.post .lead{ font-weight:700; color:var(--ink) !important; }
+.post .note{ font-size:14.5px; margin-top:16px; padding-top:12px; border-top:1px dashed rgba(26,20,16,.3); }
+.post p + p{ margin-top:10px; }
+.post .btn{ margin-top:18px; }
+.post-more{ margin-top:14px; }
+.post-more > summary{ display:inline-flex; align-items:center; gap:6px; cursor:pointer; list-style:none; font-weight:700; font-size:15.5px; color:var(--red-ink); border-bottom:1px solid currentColor; padding-bottom:1px; }
+.post-more > summary::-webkit-details-marker{ display:none; }
+.post-more > summary::after{ content:"＋"; font-size:14px; }
+.post-more[open] > summary::after{ content:"－"; }
+.post-more[open] > summary .open-t{ display:none; }
+.post-more:not([open]) > summary .close-t{ display:none; }
+.post-more > summary + *{ margin-top:12px; }
 
 @media (max-width: 1180px){
   .nav{ gap:16px; }
@@ -287,6 +302,26 @@ svg.i{ width:20px; height:20px; flex-shrink:0; fill:none; stroke:currentColor; s
       </div>
       <div class="posts">
         <!-- 新增公告：複製下面一整個 <article> 區塊，貼在最上面，再改日期、分類、標題和內容。最新的放最前面。 -->
+        <article class="post slip">
+          <p class="meta"><time datetime="2026-12-02">2026.12.02</time><span class="kind">公告</span></p>
+          <h2>弱勢扶助｜代書費減免</h2>
+          <p class="lead">讓需要幫助的人，也能安心完成不動產權益的保障。</p>
+          <details class="post-more"><summary><span class="open-t">看完整內容</span><span class="close-t">收起</span></summary>
+          <p>不動產登記涉及許多法律及行政程序，對於經濟弱勢家庭而言，辦理繼承、贈與、移轉或其他登記案件時，除了稅費及規費外，代辦費用也可能成為一項負擔。</p>
+          <p>因此，本所提供低收入戶及符合特定弱勢條件者「代書服務費減免／免費」扶助措施，希望在專業能力所及的範圍內，協助有需要的民眾降低辦理成本，安心處理自身及家人的不動產權益。</p>
+          <h3>哪些人可以申請？</h3>
+          <p>符合下列情形之一者，可向本所提出申請：</p>
+          <ul><li>低收入戶</li><li>中低收入戶</li><li>身心障礙者</li><li>特殊境遇家庭</li><li>其他經本所評估確有經濟困難之弱勢族群</li></ul>
+          <h3>可以協助哪些案件？</h3>
+          <p>依個案情況評估，例如：</p>
+          <ul><li>繼承登記</li><li>遺產分割相關登記</li><li>贈與登記</li><li>不動產移轉登記</li><li>其他與不動產權益保障相關之登記事項</li></ul>
+          <h3>申請方式</h3>
+          <p>如您符合上述條件，歡迎於辦理案件前與本所聯繫，並提供相關身分或資格證明文件，由本所依案件內容及實際情況評估代書服務費減免或免費辦理。</p>
+          <p>我們希望的不只是完成一件登記，而是在您需要的時候，讓專業成為一份實際的協助。</p>
+          <p class="note">※ 注意事項：本扶助措施以代書服務費為主要減免範圍；土地登記規費、書狀費、謄本費、印花稅、契稅、土地增值稅、贈與稅及其他依法應繳納之稅費或第三方收費，除法律另有規定外，原則上不包含於免費範圍內。實際減免資格、案件範圍及服務內容，仍以本所個案審核結果為準。</p>
+          <a class="btn btn-line" href="https://lin.ee/u00X5EO" target="_blank" rel="noopener noreferrer"><svg class="i"><use href="#i-line"/></svg>洽詢弱勢扶助方案</a>
+          </details>
+        </article>
         <article class="post slip">
           <p class="meta"><time datetime="2026-12-02">2026.12.02</time><span class="kind">公告</span></p>
           <h2>公佈欄開張</h2>
